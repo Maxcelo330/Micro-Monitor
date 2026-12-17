@@ -1,0 +1,9 @@
+{
+  "enabled": false,
+  "mailbox": "NOMBRE EXACTO DEL BUZÓN EN OUTLOOK",
+  "folder": ["Bandeja de entrada"],
+  "sender": "Analista Microbiología",
+  "keywords": [],
+  "capture_all": false,
+  "interval_seconds": 60
+}

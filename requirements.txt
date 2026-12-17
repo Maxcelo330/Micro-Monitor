@@ -1,2 +1,4 @@
 fastapi==0.115.12
 uvicorn[standard]==0.34.2
+pywebpush==2.5.0
+pywin32==312; sys_platform == "win32"
