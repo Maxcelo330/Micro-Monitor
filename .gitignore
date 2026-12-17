@@ -1,0 +1,16 @@
+private/
+__pycache__/
+*.pyc
+.venv/
+.vscode/
+*.sqlite*
+.env
+logs/
+*.eml
+*.msg
+*.pst
+*.ost
+*.db
+*.error
+!docs/demo.json
+

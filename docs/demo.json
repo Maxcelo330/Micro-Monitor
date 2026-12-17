@@ -1,0 +1,4 @@
+[
+ {"type":"Desvío","sampled_at":"2026-12-16T09:00","result_date":"2026-12-17","date":"2026-12-16T09:00","equipment":"Llenadora ficticia 2","point":"Boquilla ficticia 04","result":"Resultado ficticio pendiente de verificar","person":"","status":"Pendiente","action":"","subject":"Asunto ficticio de correo","source":"Correo ficticio de demostración","activity":"","evidence":"Registro ilustrativo; no corresponde a una instalación real.","confirmed":false},
+ {"type":"Saneamiento","sampled_at":"2026-12-16T11:00","date":"2026-12-16T11:00","equipment":"Llenadora ficticia 2","point":"Boquilla ficticia 04","result":"","person":"Responsable ficticio","status":"Realizado","action":"","subject":"Mensaje ficticio de saneamiento","source":"Chat ficticio de demostración","activity":"Actividad ilustrativa de limpieza","evidence":"Evidencia ficticia","confirmed":true,"deviation_id":""}
+]
